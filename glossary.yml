@@ -1,0 +1,345 @@
+version: 1
+scope: book
+languages: [en, fa, ar, fr, es, pt, ru, zh, hi, ur, ja, id]
+terms:
+  - source: معرفت امام
+    kind: concept
+    note: "knowledge and recognition of the infallible Imam, central theme of the book"
+    render:
+      en: "knowledge of the Imam"
+      fa: "معرفت امام"
+      ar: "معرفة الإمام"
+      fr: "connaissance de l'Imam"
+      es: "conocimiento del Imam"
+      pt: "conhecimento do Imam"
+      ru: "познание имама"
+      zh: "认识伊玛目"
+      hi: "इमाम की पहचान"
+      ur: "معرفتِ امام"
+      ja: "イマームの認識"
+      id: "makrifat Imam"
+
+  - source: خلیفة الله
+    kind: concept
+    note: "divine vicegerent appointed by God on earth"
+    render:
+      en: "vicegerent of God"
+      fa: "خلیفة الله"
+      ar: "خليفة الله"
+      fr: "vicaire de Dieu"
+      es: "vicegerente de Dios"
+      pt: "vice-gerente de Deus"
+      ru: "наместник Бога"
+      zh: "真主的大地代治者"
+      hi: "ख़लीफ़तुल्लाह"
+      ur: "خلیفۃ اللہ"
+      ja: "神の代理人"
+      id: "khalifatullah"
+
+  - source: تفویض
+    kind: concept
+    note: "delegation of religious or cosmic affairs to the Imams, as treated in chapter 21"
+    render:
+      en: "tafwid"
+      fa: "تفویض"
+      ar: "التفويض"
+      fr: "tafwid"
+      es: "tafwid"
+      pt: "tafwid"
+      ru: "тафвид"
+      zh: "授权论"
+      hi: "तफ़वीज़"
+      ur: "تفویض"
+      ja: "タフウィード"
+      id: "tafwid"
+
+  - source: چهارده معصوم
+    kind: concept
+    note: "the Fourteen Infallibles of Twelver Shi'ism"
+    render:
+      en: "the Fourteen Infallibles"
+      fa: "چهارده معصوم"
+      ar: "المعصومون الأربعة عشر"
+      fr: "les Quatorze Infaillibles"
+      es: "los Catorce Infalibles"
+      pt: "os Quatorze Infalíveis"
+      ru: "Четырнадцать Непорочных"
+      zh: "十四位无谬者"
+      hi: "चौदह मासूम"
+      ur: "چودہ معصومین"
+      ja: "十四人の無謬者"
+      id: "Empat Belas Maksum"
+
+  - source: طریقیت
+    kind: concept
+    note: "instrumental significance in usul and theology, paired with mawdu'iyya"
+    render:
+      en: "instrumentality"
+      fa: "طریقیت"
+      ar: "الطريقية"
+      fr: "valeur instrumentale"
+      es: "valor instrumental"
+      pt: "valor instrumental"
+      ru: "инструментальность"
+      zh: "工具性"
+      hi: "तरीक़ियत"
+      ur: "طریقیت"
+      ja: "媒介性"
+      id: "thariqiyyah"
+
+  - source: موضوعیت
+    kind: concept
+    note: "intrinsic significance in usul and theology, paired with tariqiyya"
+    render:
+      en: "intrinsic value"
+      fa: "موضوعیت"
+      ar: "الموضوعية"
+      fr: "valeur intrinsèque"
+      es: "valor intrínseco"
+      pt: "valor intrínseco"
+      ru: "самоценность"
+      zh: "本体性"
+      hi: "मौज़ूइयत"
+      ur: "موضوعیت"
+      ja: "本質的価値"
+      id: "maudhu'iyyah"
+
+  - source: باب الله
+    kind: concept
+    note: "lit. Gate of God, a theological epithet of the Imam in Ziyarat al-Jami'a al-Kabira"
+    render:
+      en: "Gate of God"
+      fa: "باب الله"
+      ar: "باب الله"
+      fr: "Porte de Dieu"
+      es: "Puerta de Dios"
+      pt: "Porta de Deus"
+      ru: "Врата Бога"
+      zh: "真主之门"
+      hi: "बाब-ए-ख़ुदा"
+      ur: "باب اللہ"
+      ja: "神の門"
+      id: "Babullah"
+
+  - source: وجه الله
+    kind: concept
+    note: "lit. Face of God, a theological epithet applied to the Imams"
+    render:
+      en: "Face of God"
+      fa: "وجه الله"
+      ar: "وجه الله"
+      fr: "Face de Dieu"
+      es: "Rostro de Dios"
+      pt: "Face de Deus"
+      ru: "Лик Бога"
+      zh: "真主之颜"
+      hi: "वजहुल्लाह"
+      ur: "وجہ اللہ"
+      ja: "神の御顔"
+      id: "Wajhullah"
+
+  - source: عین الله
+    kind: concept
+    note: "lit. Eye of God, an epithet of the Imam in Shi'i ziyarat literature"
+    render:
+      en: "Eye of God"
+      fa: "عین الله"
+      ar: "عين الله"
+      fr: "Œil de Dieu"
+      es: "Ojo de Dios"
+      pt: "Olho de Deus"
+      ru: "Око Бога"
+      zh: "真主之眼"
+      hi: "ऐनुल्लाह"
+      ur: "عین اللہ"
+      ja: "神の目"
+      id: "Ainullah"
+
+  - source: لسان الله
+    kind: concept
+    note: "lit. Tongue of God, an epithet of the Imam as divine spokesperson"
+    render:
+      en: "Tongue of God"
+      fa: "لسان الله"
+      ar: "لسان الله"
+      fr: "Langue de Dieu"
+      es: "Lengua de Dios"
+      pt: "Língua de Deus"
+      ru: "Язык Бога"
+      zh: "真主之舌"
+      hi: "लिसानुल्लाह"
+      ur: "لسان اللہ"
+      ja: "神の舌"
+      id: "Lisanullah"
+
+  - source: یدالله
+    kind: concept
+    note: "lit. Hand of God, an epithet of the Imam in Shi'i theology"
+    render:
+      en: "Hand of God"
+      fa: "یدالله"
+      ar: "يد الله"
+      fr: "Main de Dieu"
+      es: "Mano de Dios"
+      pt: "Mão de Deus"
+      ru: "Рука Бога"
+      zh: "真主之手"
+      hi: "यदुल्लाह"
+      ur: "ید اللہ"
+      ja: "神の御手"
+      id: "Yadullah"
+
+  - source: تولی
+    kind: concept
+    note: "loving allegiance to the Ahl al-Bayt, paired with tabarri"
+    render:
+      en: "tawalli"
+      fa: "تولی"
+      ar: "التولي"
+      fr: "tawalli"
+      es: "tawalli"
+      pt: "tawalli"
+      ru: "тавалли"
+      zh: "效忠"
+      hi: "तवल्ली"
+      ur: "تولیٰ"
+      ja: "タワッリー"
+      id: "tawalli"
+
+  - source: تبری
+    kind: concept
+    note: "dissociation from the enemies of the Ahl al-Bayt, paired with tawalli"
+    render:
+      en: "tabarri"
+      fa: "تبری"
+      ar: "التبري"
+      fr: "tabarri"
+      es: "tabarri"
+      pt: "tabarri"
+      ru: "табарри"
+      zh: "远离"
+      hi: "तबर्री"
+      ur: "تبریٰ"
+      ja: "タバッリー"
+      id: "tabarri"
+
+  - source: ایمان مستقر
+    kind: concept
+    note: "steadfast, permanent faith as contrasted with temporary faith in hadith"
+    render:
+      en: "steadfast faith"
+      fa: "ایمان مستقر"
+      ar: "الإيمان المستقر"
+      fr: "foi affermie"
+      es: "fe firme"
+      pt: "fé firme"
+      ru: "стойкая вера"
+      zh: "坚定的信仰"
+      hi: "स्थिर ईमान"
+      ur: "ایمانِ مستقر"
+      ja: "堅固な信仰"
+      id: "iman mustaqarr"
+
+  - source: امین الله فی خلقه
+    kind: formula
+    note: "honorific formula meaning Trustee of God among His creation"
+    render:
+      en: "Trustee of God among His creation"
+      fa: "امین الله فی خلقه"
+      ar: "أمين الله في خلقه"
+      fr: "Dépositaire de Dieu parmi Sa création"
+      es: "Fideicomisario de Dios entre Su creación"
+      pt: "Fiel depositário de Deus entre Sua criação"
+      ru: "Доверенный Бога среди Его творений"
+      zh: "真主在造物中的受托者"
+      hi: "अमीनुल्लाह फ़ी ख़ल्क़िही"
+      ur: "امین اللہ فی خلقہ"
+      ja: "被造物における神の受託者"
+      id: "aminullah fi khalqihi"
+
+  - source: زیارت جامعه کبیره
+    kind: title
+    note: "the Grand Comprehensive Visitation text narrated from Imam al-Hadi"
+    render:
+      en: "Ziyarat al-Jami'a al-Kabira"
+      fa: "زیارت جامعه کبیره"
+      ar: "الزيارة الجامعة الكبيرة"
+      fr: "Ziyarat al-Jami'a al-Kabira"
+      es: "Ziyarat al-Yami'a al-Kabira"
+      pt: "Ziyarat al-Jami'a al-Kabira"
+      ru: "Зиярат аль-Джамиа аль-Кабира"
+      zh: "大综合朝圣辞"
+      hi: "ज़ियारत जामिया कबीरा"
+      ur: "زیارتِ جامعہ کبیرہ"
+      ja: "ズィヤーラト・アル＝ジャーミア・アル＝カビーラ"
+      id: "Ziarah al-Jami'ah al-Kabirah"
+
+  - source: بحارالانوار
+    kind: title
+    variants: ["بحار الانوار", "بحارالأنوار"]
+    note: "encyclopedic hadith compilation by Allama al-Majlisi"
+    render:
+      en: "Bihar al-Anwar"
+      fa: "بحارالانوار"
+      ar: "بحار الأنوار"
+      fr: "Bihar al-Anwar"
+      es: "Bihar al-Anwar"
+      pt: "Bihar al-Anwar"
+      ru: "Бихар аль-анвар"
+      zh: "光明之海"
+      hi: "बिहार अल-अनवार"
+      ur: "بحار الانوار"
+      ja: "ビハール・アル＝アンワール"
+      id: "Bihar al-Anwar"
+
+  - source: اصول کافی
+    kind: title
+    variants: ["اصول كافي"]
+    note: "first part of al-Kafi by Shaykh al-Kulayni"
+    render:
+      en: "Usul al-Kafi"
+      fa: "اصول کافی"
+      ar: "أصول الكافي"
+      fr: "Usul al-Kafi"
+      es: "Usul al-Kafi"
+      pt: "Usul al-Kafi"
+      ru: "Усуль аль-Кафи"
+      zh: "足本圣训经·根本卷"
+      hi: "उसूल अल-काफ़ी"
+      ur: "اصولِ کافی"
+      ja: "ウスール・アル＝カーフィー"
+      id: "Ushul al-Kafi"
+
+  - source: کمال الدین و تمام النعمة
+    kind: title
+    note: "classic work on the occultation by Shaykh al-Saduq"
+    render:
+      en: "Kamal al-Din wa Tamam al-Ni'ma"
+      fa: "کمال الدین و تمام النعمة"
+      ar: "كمال الدين وتمام النعمة"
+      fr: "Kamal al-Din wa Tamam al-Ni'ma"
+      es: "Kamal al-Din wa Tamam al-Ni'ma"
+      pt: "Kamal al-Din wa Tamam al-Ni'ma"
+      ru: "Камаль ад-дин ва тамам ан-нима"
+      zh: "信仰的完善与恩典的圆满"
+      hi: "कमालुद्दीन व तमामुन्नेअमा"
+      ur: "کمال الدین و تمام النعمہ"
+      ja: "カマール・アッ＝ディーン・ワ・タマーム・アン＝ニウマ"
+      id: "Kamal al-Din wa Tamam al-Ni'mah"
+
+  - source: تفسیر علی بن ابراهیم قمی
+    kind: title
+    note: "early Shi'i Qur'an commentary by Ali ibn Ibrahim al-Qummi"
+    render:
+      en: "Tafsir Ali ibn Ibrahim al-Qummi"
+      fa: "تفسیر علی بن ابراهیم قمی"
+      ar: "تفسير علي بن إبراهيم القمي"
+      fr: "Tafsir Ali ibn Ibrahim al-Qummi"
+      es: "Tafsir Ali ibn Ibrahim al-Qummi"
+      pt: "Tafsir Ali ibn Ibrahim al-Qummi"
+      ru: "Тафсир Али ибн Ибрахима аль-Кумми"
+      zh: "阿里·伊本·易卜拉欣·库米注经"
+      hi: "तफ़्सीर अली बिन इब्राहीम क़ुम्मी"
+      ur: "تفسیرِ علی بن ابراہیم قمی"
+      ja: "タフスィール・アリー・イブン・イブラーヒーム・アル＝クンミー"
+      id: "Tafsir Ali bin Ibrahim al-Qummi"

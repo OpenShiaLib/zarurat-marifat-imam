@@ -1,0 +1,28 @@
+---
+slug: zarurat-marifat-imam
+source_id: "Tarid"
+source_key: "tarid-fa-zarurat-marifat-imam"
+title:
+  original: "ضرورت معرفت امام (امام‌شناسی)"
+  en: "Necessity of Knowing the Imam (Imamology)"
+author:
+  original: "مجموعهٔ طرید (Tarid)"
+language: "fa"
+volume_count: 1
+license: free-publication (republished with permission of the collection owner)
+status: published
+source_frozen: true
+canonical_baseline: "canonical-v1"
+frozen_at: "2026-12-24"
+canonical_fingerprint: "1170d52b90218a4d305ddf6c6d99d1ba1f968437b40b2473bf27c4683d6f1fc8"
+outputs:
+  web: published   # Astro Starlight static site from content/
+  pdf: published   # ConTeXt LMTX printable PDF
+  epub: published  # EPUB 3
+  translations: planned  # 12-language Eshia pipeline
+provenance:
+  origin: "Tarid"
+  collection_note: "Published from the Tarid (نشر طرید) collection (distinct from Ghaemiyeh digital library editions)."
+  source_format: "canonical-json"
+  archived_at: "2026-12-21"
+  source_files_kept_verbatim: false

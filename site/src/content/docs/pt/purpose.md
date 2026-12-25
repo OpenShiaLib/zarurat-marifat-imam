@@ -1,25 +1,22 @@
 ---
 title: "Propósito e regras"
-description: "Este idioma ainda não foi traduzido."
-template: splash
-prev: false
-next: false
-hero:
-  title: "Propósito e regras"
+description: "Publicação não é aprovação."
 ---
+# Propósito deste arquivo
 
-<div class="eshia-stub-card">
-  <p>Este idioma ainda não foi traduzido.</p>
-  <a class="eshia-primary-btn" href="../fa/purpose/">Ler o texto original</a>
-</div>
+Um **arquivo de referência** do texto original de obras cuja licença de
+publicação é livre, para que pesquisadores possam **verificar os fatos nos
+próprios livros**.
 
-<div class="eshia-notice-banner"><p>Este texto é publicado apenas como referência de pesquisa, sem julgamento do seu conteúdo. Publicar não é aprovação, recomendação nem convite para crer ou agir.</p></div>
+## O que este texto não é
 
-<nav class="eshia-lang-bar" aria-label="Idiomas disponíveis">
-  <p class="eshia-lang-bar-title">Idiomas disponíveis</p>
-  <div class="eshia-lang-pills">
-    <a class="eshia-lang-pill" dir="rtl" href="../fa/purpose/">فارسی</a>
-    <a class="eshia-lang-pill" dir="rtl" href="../ar/purpose/">العربية</a>
-    <a class="eshia-lang-pill" dir="ltr" href="../en/purpose/">English</a>
-  </div>
-</nav>
+- **Aprovação** de seu conteúdo, afirmações ou argumentos.
+- Uma **recomendação ou convite** a agir ou crer.
+- Um **julgamento** sobre uma escola, seita, corrente ou pessoa.
+- **Censura**, supressão ou edição semântica do texto.
+- **Afiliação** com os autores, narradores ou instituições de origem.
+
+> **Publicação não é aprovação.** O texto é reproduzido sem alterações.
+
+A interpretação e o uso são responsabilidade do leitor. Os materiais são de
+décadas ou séculos passados e devem ser lidos em seu contexto histórico.

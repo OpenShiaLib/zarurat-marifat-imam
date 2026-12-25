@@ -1,25 +1,19 @@
 ---
 title: "宗旨与规则"
-description: "此语言尚未翻译。"
-template: splash
-prev: false
-next: false
-hero:
-  title: "宗旨与规则"
+description: "发布并不表示认可。"
 ---
+# 本档案的宗旨
 
-<div class="eshia-stub-card">
-  <p>此语言尚未翻译。</p>
-  <a class="eshia-primary-btn" href="../fa/purpose/">阅读原文</a>
-</div>
+本档案是**参考性档案**，收录可自由发布的著作原文，以便研究者**依据原书核实事实**。
 
-<div class="eshia-notice-banner"><p>本书仅作为研究参考出版，不对其内容作任何评判。出版不等于认可、推荐，也不构成信仰或行动的号召。</p></div>
+## 本文本不是什么
 
-<nav class="eshia-lang-bar" aria-label="可用语言">
-  <p class="eshia-lang-bar-title">可用语言</p>
-  <div class="eshia-lang-pills">
-    <a class="eshia-lang-pill" dir="rtl" href="../fa/purpose/">فارسی</a>
-    <a class="eshia-lang-pill" dir="rtl" href="../ar/purpose/">العربية</a>
-    <a class="eshia-lang-pill" dir="ltr" href="../en/purpose/">English</a>
-  </div>
-</nav>
+- 并非对其内容、主张或论证的**认可**。
+- 并非行动或信仰的**推荐或邀请**。
+- 并非对任何学派、宗派、思潮或个人的**评判**。
+- 并非对文本的**审查**、删节或语义编辑。
+- 并非与作者、传述者或来源机构的**隶属关系**。
+
+> **发布并不表示认可。** 文本按原样复制，未作改动。
+
+解释与使用由读者自行负责。材料来自过去数十年或数世纪，应在历史语境中阅读。

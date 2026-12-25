@@ -21,7 +21,16 @@ hero:
   <div class="eshia-lang-pills">
     <a class="eshia-lang-pill" dir="rtl" href="../fa/">فارسی</a>
     <span class="eshia-lang-pill is-active" dir="rtl" aria-current="page">العربية</span>
+    <a class="eshia-lang-pill" dir="rtl" href="../ur/">اردو</a>
     <a class="eshia-lang-pill" dir="ltr" href="../en/">English</a>
+    <a class="eshia-lang-pill" dir="ltr" href="../fr/">Français</a>
+    <a class="eshia-lang-pill" dir="ltr" href="../es/">Español</a>
+    <a class="eshia-lang-pill" dir="ltr" href="../pt/">Português</a>
+    <a class="eshia-lang-pill" dir="ltr" href="../ru/">Русский</a>
+    <a class="eshia-lang-pill" dir="ltr" href="../zh/">中文</a>
+    <a class="eshia-lang-pill" dir="ltr" href="../hi/">हिन्दी</a>
+    <a class="eshia-lang-pill" dir="ltr" href="../ja/">日本語</a>
+    <a class="eshia-lang-pill" dir="ltr" href="../id/">Bahasa Indonesia</a>
   </div>
 </nav>
 
@@ -40,7 +49,7 @@ hero:
     <li><a class="eshia-toc-link" href="./003-ch-003/"><span class="eshia-toc-num">3</span><span class="eshia-toc-title">۳- تعريف الهداة الإلهيين من قِبَل الله تعالى</span></a></li>
     <li><a class="eshia-toc-link" href="./004-ch-004/"><span class="eshia-toc-num">4</span><span class="eshia-toc-title">4- تعريف الهداة الإلهيين من قبل الله تعالى</span></a></li>
     <li><a class="eshia-toc-link" href="./005-ch-005/"><span class="eshia-toc-num">5</span><span class="eshia-toc-title">۵- عبادة الله من خلال التسليم للمصطفَين الإلهيين</span></a></li>
-    <li><a class="eshia-toc-link" href="./006-ch-006/"><span class="eshia-toc-num">6</span><span class="eshia-toc-title">۶- استكبار الشيطان (لعنة الله عليه) عن السجود لآدم (علیه السلام)</span></a></li>
+    <li><a class="eshia-toc-link" href="./006-ch-006/"><span class="eshia-toc-num">6</span><span class="eshia-toc-title">۶- استكبار الشيطان (لعنة الله عليه) عن السجود لآدم (عليه السلام)</span></a></li>
     <li><a class="eshia-toc-link" href="./007-ch-007/"><span class="eshia-toc-num">7</span><span class="eshia-toc-title">۷- عدم إيمان الشيطان (لعنة الله عليه) القلبي بالله تعالى</span></a></li>
     <li><a class="eshia-toc-link" href="./008-ch-008/"><span class="eshia-toc-num">8</span><span class="eshia-toc-title">8- مقام خلافة الله لحجج الله تعالى</span></a></li>
     <li><a class="eshia-toc-link" href="./009-ch-009/"><span class="eshia-toc-num">9</span><span class="eshia-toc-title">۹- كون معرفة الحجج الإلهية ذات الموضوعية والطريقية</span></a></li>
@@ -57,20 +66,20 @@ hero:
     <li><a class="eshia-toc-link" href="./020-ch-020/"><span class="eshia-toc-num">20</span><span class="eshia-toc-title">20- معرفة الإمام وقبول مناصبه الإلهية - 2</span></a></li>
     <li><a class="eshia-toc-link" href="./021-ch-021/"><span class="eshia-toc-num">21</span><span class="eshia-toc-title">۲۱- التفويض الأمر إلى الأئمة الأطهار (عليهم السلام) - ۱</span></a></li>
     <li><a class="eshia-toc-link" href="./022-ch-022/"><span class="eshia-toc-num">22</span><span class="eshia-toc-title">22- تفويض الأمر إلى الأئمة الأطهار (عليهم السلام) - 2</span></a></li>
-    <li><a class="eshia-toc-link" href="./023-ch-023/"><span class="eshia-toc-num">23</span><span class="eshia-toc-title">۲۳- تعريف الإمام جعفر الصادق (علیه السلام) بالإمام</span></a></li>
-    <li><a class="eshia-toc-link" href="./024-ch-024/"><span class="eshia-toc-num">24</span><span class="eshia-toc-title">۲۴- الحد الأدنى من معرفة الإمام المعصوم (علیه السلام)</span></a></li>
+    <li><a class="eshia-toc-link" href="./023-ch-023/"><span class="eshia-toc-num">23</span><span class="eshia-toc-title">۲۳- تعريف الإمام جعفر الصادق (عليه السلام) بالإمام</span></a></li>
+    <li><a class="eshia-toc-link" href="./024-ch-024/"><span class="eshia-toc-num">24</span><span class="eshia-toc-title">۲۴- الحد الأدنى من معرفة الإمام المعصوم (عليه السلام)</span></a></li>
     <li><a class="eshia-toc-link" href="./025-ch-025/"><span class="eshia-toc-num">25</span><span class="eshia-toc-title">25- أهل البيت (عليهم السلام) في مرآة الزيارة الجامعة الكبيرة - 1</span></a></li>
-    <li><a class="eshia-toc-link" href="./026-ch-026/"><span class="eshia-toc-num">26</span><span class="eshia-toc-title">۲۶- أهل البيت (علیهم السلام) في مرآة الزيارة الجامعة الكبيرة - ۲</span></a></li>
-    <li><a class="eshia-toc-link" href="./027-ch-027/"><span class="eshia-toc-num">27</span><span class="eshia-toc-title">۲۷- أهل البيت (علیهم السلام) في مرآة الزيارة الجامعة الكبيرة - ۳</span></a></li>
-    <li><a class="eshia-toc-link" href="./028-ch-028/"><span class="eshia-toc-num">28</span><span class="eshia-toc-title">۲۸- أهل البيت (علیهم السلام) في مرآة الزيارة الجامعة الكبيرة - ۴</span></a></li>
+    <li><a class="eshia-toc-link" href="./026-ch-026/"><span class="eshia-toc-num">26</span><span class="eshia-toc-title">۲۶- أهل البيت (عليهم السلام) في مرآة الزيارة الجامعة الكبيرة - ۲</span></a></li>
+    <li><a class="eshia-toc-link" href="./027-ch-027/"><span class="eshia-toc-num">27</span><span class="eshia-toc-title">۲۷- أهل البيت (عليهم السلام) في مرآة الزيارة الجامعة الكبيرة - ۳</span></a></li>
+    <li><a class="eshia-toc-link" href="./028-ch-028/"><span class="eshia-toc-num">28</span><span class="eshia-toc-title">۲۸- أهل البيت (عليهم السلام) في مرآة الزيارة الجامعة الكبيرة - ۴</span></a></li>
     <li><a class="eshia-toc-link" href="./029-ch-029/"><span class="eshia-toc-num">29</span><span class="eshia-toc-title">29- أهل البيت (عليهم السلام) في مرآة الزيارة الجامعة الكبيرة - 5</span></a></li>
     <li><a class="eshia-toc-link" href="./030-ch-030/"><span class="eshia-toc-num">30</span><span class="eshia-toc-title">30- أهل البيت في مرآة الزيارة الجامعة الكبيرة - 6</span></a></li>
-    <li><a class="eshia-toc-link" href="./031-ch-031/"><span class="eshia-toc-num">31</span><span class="eshia-toc-title">۳۱- الإمام المعصوم (علیه السلام) راعٍ للأمة ومتكفّل بها</span></a></li>
-    <li><a class="eshia-toc-link" href="./032-ch-032/"><span class="eshia-toc-num">32</span><span class="eshia-toc-title">۳۲- معرفة الإمام المعصوم (علیه السلام) منبع جميع الخيرات</span></a></li>
-    <li><a class="eshia-toc-link" href="./033-ch-033/"><span class="eshia-toc-num">33</span><span class="eshia-toc-title">۳۳- بابية الأئمة الأطهار (علیهم السلام) لله</span></a></li>
+    <li><a class="eshia-toc-link" href="./031-ch-031/"><span class="eshia-toc-num">31</span><span class="eshia-toc-title">۳۱- الإمام المعصوم (عليه السلام) راعٍ للأمة ومتكفّل بها</span></a></li>
+    <li><a class="eshia-toc-link" href="./032-ch-032/"><span class="eshia-toc-num">32</span><span class="eshia-toc-title">۳۲- معرفة الإمام المعصوم (عليه السلام) منبع جميع الخيرات</span></a></li>
+    <li><a class="eshia-toc-link" href="./033-ch-033/"><span class="eshia-toc-num">33</span><span class="eshia-toc-title">۳۳- بابية الأئمة الأطهار (عليهم السلام) لله</span></a></li>
     <li><a class="eshia-toc-link" href="./034-ch-034/"><span class="eshia-toc-num">34</span><span class="eshia-toc-title">34- حاجة الإنسان إلى الإمام المعصوم في الأصول والفروع</span></a></li>
     <li><a class="eshia-toc-link" href="./035-ch-035/"><span class="eshia-toc-num">35</span><span class="eshia-toc-title">35- الإمام المعصوم: الأب الشفيق والأم الرحيمة</span></a></li>
-    <li><a class="eshia-toc-link" href="./036-ch-036/"><span class="eshia-toc-num">36</span><span class="eshia-toc-title">۳۶- نوعا الهداية من قِبَل الإمام المعصوم (علیه السلام)</span></a></li>
+    <li><a class="eshia-toc-link" href="./036-ch-036/"><span class="eshia-toc-num">36</span><span class="eshia-toc-title">۳۶- نوعا الهداية من قِبَل الإمام المعصوم (عليه السلام)</span></a></li>
     <li><a class="eshia-toc-link" href="./037-ch-037/"><span class="eshia-toc-num">37</span><span class="eshia-toc-title">37- معرفة الإمام: الأساس الوحيد لمعرفة الله</span></a></li>
     <li><a class="eshia-toc-link" href="./038-ch-038/"><span class="eshia-toc-num">38</span><span class="eshia-toc-title">38- المعنى الدقيق للهداية والضلالة في القرآن المجيد</span></a></li>
     <li><a class="eshia-toc-link" href="./039-ch-039/"><span class="eshia-toc-num">39</span><span class="eshia-toc-title">39- شرك منكر ولاية الأئمة الأطهار (عليهم السلام)</span></a></li>
@@ -94,7 +103,7 @@ hero:
     <li><a class="eshia-toc-link" href="./057-ch-057/"><span class="eshia-toc-num">57</span><span class="eshia-toc-title">۵۷- كمال حيدري = ناقص عُمري</span></a></li>
     <li><a class="eshia-toc-link" href="./058-ch-058/"><span class="eshia-toc-num">58</span><span class="eshia-toc-title">58- ولاية أهل البيت: وسيلة امتحان الخلائق</span></a></li>
     <li><a class="eshia-toc-link" href="./059-ch-059/"><span class="eshia-toc-num">59</span><span class="eshia-toc-title">۵۹- معرفة حجة الله ابتداءَ كل عبادة وانتهاءَها</span></a></li>
-    <li><a class="eshia-toc-link" href="./060-ch-060/"><span class="eshia-toc-num">60</span><span class="eshia-toc-title">۶۰- وجوب ولاية أهل البيت (علیهم السلام) في كل حال</span></a></li>
+    <li><a class="eshia-toc-link" href="./060-ch-060/"><span class="eshia-toc-num">60</span><span class="eshia-toc-title">۶۰- وجوب ولاية أهل البيت (عليهم السلام) في كل حال</span></a></li>
     <li><a class="eshia-toc-link" href="./061-ch-061/"><span class="eshia-toc-num">61</span><span class="eshia-toc-title">61- معرفة وإنكار الإمام المعصوم (عليه السلام)</span></a></li>
     <li><a class="eshia-toc-link" href="./062-ch-062/"><span class="eshia-toc-num">62</span><span class="eshia-toc-title">62- كفر وشرك منكر الإمام المعصوم (عليه السلام)</span></a></li>
     <li><a class="eshia-toc-link" href="./063-ch-063/"><span class="eshia-toc-num">63</span><span class="eshia-toc-title">63- تعبير «الصنم» عن أئمة الكفر في الروايات</span></a></li>
@@ -107,7 +116,7 @@ hero:
     <li><a class="eshia-toc-link" href="./070-ch-070/"><span class="eshia-toc-num">70</span><span class="eshia-toc-title">70- سعادة أهل الإيمان بسبب ولاية أهل البيت</span></a></li>
     <li><a class="eshia-toc-link" href="./071-ch-071/"><span class="eshia-toc-num">71</span><span class="eshia-toc-title">۷۱- مقارنة سيئة المتديّن بحسنة غير المتديّن</span></a></li>
     <li><a class="eshia-toc-link" href="./072-ch-072/"><span class="eshia-toc-num">72</span><span class="eshia-toc-title">۷۲- الفصل بين شخصيات الأفراد وأعمالهم</span></a></li>
-    <li><a class="eshia-toc-link" href="./073-ch-073/"><span class="eshia-toc-num">73</span><span class="eshia-toc-title">۷۳- نجاة أهل الإيمان ببركة ولاية الأئمة الأطهار (علیهم السلام)</span></a></li>
+    <li><a class="eshia-toc-link" href="./073-ch-073/"><span class="eshia-toc-num">73</span><span class="eshia-toc-title">۷۳- نجاة أهل الإيمان ببركة ولاية الأئمة الأطهار (عليهم السلام)</span></a></li>
     <li><a class="eshia-toc-link" href="./074-ch-074/"><span class="eshia-toc-num">74</span><span class="eshia-toc-title">۷۴- طهارة أهل الجنة</span></a></li>
     <li><a class="eshia-toc-link" href="./075-ch-075/"><span class="eshia-toc-num">75</span><span class="eshia-toc-title">75- التطهر بنار جهنم</span></a></li>
     <li><a class="eshia-toc-link" href="./076-ch-076/"><span class="eshia-toc-num">76</span><span class="eshia-toc-title">76- التطهر من الذنوب بتحمل شدائد المحشر</span></a></li>
@@ -115,7 +124,7 @@ hero:
     <li><a class="eshia-toc-link" href="./078-ch-078/"><span class="eshia-toc-num">78</span><span class="eshia-toc-title">78- التطهر من الذنوب بشدة سكرات الموت</span></a></li>
     <li><a class="eshia-toc-link" href="./079-ch-079/"><span class="eshia-toc-num">79</span><span class="eshia-toc-title">۷۹- أنواع احتضار المؤمن والكافر</span></a></li>
     <li><a class="eshia-toc-link" href="./080-ch-080/"><span class="eshia-toc-num">80</span><span class="eshia-toc-title">80- التطهر في عالم البرزخ [القبر]</span></a></li>
-    <li><a class="eshia-toc-link" href="./081-ch-081/"><span class="eshia-toc-num">81</span><span class="eshia-toc-title">۸۱- قلق الأئمة الأطهار (علیهم السلام) من برزخ الشيعة</span></a></li>
+    <li><a class="eshia-toc-link" href="./081-ch-081/"><span class="eshia-toc-num">81</span><span class="eshia-toc-title">۸۱- قلق الأئمة الأطهار (عليهم السلام) من برزخ الشيعة</span></a></li>
     <li><a class="eshia-toc-link" href="./082-ch-082/"><span class="eshia-toc-num">82</span><span class="eshia-toc-title">82- ضغطة القبر للمؤمنين</span></a></li>
     <li><a class="eshia-toc-link" href="./083-ch-083/"><span class="eshia-toc-num">83</span><span class="eshia-toc-title">83- أحوال الناس في عالم البرزخ</span></a></li>
     <li><a class="eshia-toc-link" href="./084-ch-084/"><span class="eshia-toc-num">84</span><span class="eshia-toc-title">84- أنواع التطهير وأقسام الشفاعة</span></a></li>

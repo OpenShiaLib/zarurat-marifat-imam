@@ -32,7 +32,7 @@ It is **not** approval of the content, a recommendation to believe or act on it,
 | Paragraphs | 2,264 |
 | Footnote references | 57 |
 | Words | 77,478 |
-| Languages in this repository | `ar`, `en`, `fa` |
+| Languages in this repository | `ar`, `en`, `es`, `fa`, `fr`, `hi`, `id`, `ja`, `pt`, `ru`, `ur`, `zh` |
 
 Numbers are counted from `content/fa/book.json`, the single source of truth for every build.
 
@@ -40,6 +40,15 @@ Numbers are counted from `content/fa/book.json`, the single source of truth for 
 
 - `ar` (Arabic) — on branch `lang/ar`
 - `en` (English) — on branch `main`
+- `es` (Spanish) — on branch `lang/es`
+- `fr` (French) — on branch `lang/fr`
+- `hi` (Hindi) — on branch `lang/hi`
+- `id` (Indonesian) — on branch `lang/id`
+- `ja` (Japanese) — on branch `lang/ja`
+- `pt` (Portuguese) — on branch `lang/pt`
+- `ru` (Russian) — on branch `lang/ru`
+- `ur` (Urdu) — on branch `lang/ur`
+- `zh` (Chinese) — on branch `lang/zh`
 
 Languages that are not translated yet appear on the site as an explicit "not translated yet" page rather than falling back to the source text.
 
@@ -52,6 +61,15 @@ Pre-built binaries are published to GitHub Releases ([`latest-exports`](https://
 | `fa` (source) | [`zarurat-marifat-imam-fa.epub`](https://github.com/OpenShiaLib/zarurat-marifat-imam/releases/latest/download/zarurat-marifat-imam-fa.epub) | [`zarurat-marifat-imam-fa.pdf`](https://github.com/OpenShiaLib/zarurat-marifat-imam/releases/latest/download/zarurat-marifat-imam-fa.pdf) | [fa](https://OpenShiaLib.github.io/zarurat-marifat-imam/fa/) |
 | `en` | [`zarurat-marifat-imam-en.epub`](https://github.com/OpenShiaLib/zarurat-marifat-imam/releases/latest/download/zarurat-marifat-imam-en.epub) | [`zarurat-marifat-imam-en.pdf`](https://github.com/OpenShiaLib/zarurat-marifat-imam/releases/latest/download/zarurat-marifat-imam-en.pdf) | [en](https://OpenShiaLib.github.io/zarurat-marifat-imam/en/) |
 | `ar` | [`zarurat-marifat-imam-ar.epub`](https://github.com/OpenShiaLib/zarurat-marifat-imam/releases/latest/download/zarurat-marifat-imam-ar.epub) | [`zarurat-marifat-imam-ar.pdf`](https://github.com/OpenShiaLib/zarurat-marifat-imam/releases/latest/download/zarurat-marifat-imam-ar.pdf) | [ar](https://OpenShiaLib.github.io/zarurat-marifat-imam/ar/) |
+| `ur` | [`zarurat-marifat-imam-ur.epub`](https://github.com/OpenShiaLib/zarurat-marifat-imam/releases/latest/download/zarurat-marifat-imam-ur.epub) | [`zarurat-marifat-imam-ur.pdf`](https://github.com/OpenShiaLib/zarurat-marifat-imam/releases/latest/download/zarurat-marifat-imam-ur.pdf) | [ur](https://OpenShiaLib.github.io/zarurat-marifat-imam/ur/) |
+| `fr` | [`zarurat-marifat-imam-fr.epub`](https://github.com/OpenShiaLib/zarurat-marifat-imam/releases/latest/download/zarurat-marifat-imam-fr.epub) | [`zarurat-marifat-imam-fr.pdf`](https://github.com/OpenShiaLib/zarurat-marifat-imam/releases/latest/download/zarurat-marifat-imam-fr.pdf) | [fr](https://OpenShiaLib.github.io/zarurat-marifat-imam/fr/) |
+| `es` | [`zarurat-marifat-imam-es.epub`](https://github.com/OpenShiaLib/zarurat-marifat-imam/releases/latest/download/zarurat-marifat-imam-es.epub) | [`zarurat-marifat-imam-es.pdf`](https://github.com/OpenShiaLib/zarurat-marifat-imam/releases/latest/download/zarurat-marifat-imam-es.pdf) | [es](https://OpenShiaLib.github.io/zarurat-marifat-imam/es/) |
+| `pt` | [`zarurat-marifat-imam-pt.epub`](https://github.com/OpenShiaLib/zarurat-marifat-imam/releases/latest/download/zarurat-marifat-imam-pt.epub) | [`zarurat-marifat-imam-pt.pdf`](https://github.com/OpenShiaLib/zarurat-marifat-imam/releases/latest/download/zarurat-marifat-imam-pt.pdf) | [pt](https://OpenShiaLib.github.io/zarurat-marifat-imam/pt/) |
+| `ru` | [`zarurat-marifat-imam-ru.epub`](https://github.com/OpenShiaLib/zarurat-marifat-imam/releases/latest/download/zarurat-marifat-imam-ru.epub) | [`zarurat-marifat-imam-ru.pdf`](https://github.com/OpenShiaLib/zarurat-marifat-imam/releases/latest/download/zarurat-marifat-imam-ru.pdf) | [ru](https://OpenShiaLib.github.io/zarurat-marifat-imam/ru/) |
+| `zh` | [`zarurat-marifat-imam-zh.epub`](https://github.com/OpenShiaLib/zarurat-marifat-imam/releases/latest/download/zarurat-marifat-imam-zh.epub) | [`zarurat-marifat-imam-zh.pdf`](https://github.com/OpenShiaLib/zarurat-marifat-imam/releases/latest/download/zarurat-marifat-imam-zh.pdf) | [zh](https://OpenShiaLib.github.io/zarurat-marifat-imam/zh/) |
+| `hi` | [`zarurat-marifat-imam-hi.epub`](https://github.com/OpenShiaLib/zarurat-marifat-imam/releases/latest/download/zarurat-marifat-imam-hi.epub) | [`zarurat-marifat-imam-hi.pdf`](https://github.com/OpenShiaLib/zarurat-marifat-imam/releases/latest/download/zarurat-marifat-imam-hi.pdf) | [hi](https://OpenShiaLib.github.io/zarurat-marifat-imam/hi/) |
+| `ja` | [`zarurat-marifat-imam-ja.epub`](https://github.com/OpenShiaLib/zarurat-marifat-imam/releases/latest/download/zarurat-marifat-imam-ja.epub) | [`zarurat-marifat-imam-ja.pdf`](https://github.com/OpenShiaLib/zarurat-marifat-imam/releases/latest/download/zarurat-marifat-imam-ja.pdf) | [ja](https://OpenShiaLib.github.io/zarurat-marifat-imam/ja/) |
+| `id` | [`zarurat-marifat-imam-id.epub`](https://github.com/OpenShiaLib/zarurat-marifat-imam/releases/latest/download/zarurat-marifat-imam-id.epub) | [`zarurat-marifat-imam-id.pdf`](https://github.com/OpenShiaLib/zarurat-marifat-imam/releases/latest/download/zarurat-marifat-imam-id.pdf) | [id](https://OpenShiaLib.github.io/zarurat-marifat-imam/id/) |
 
 ## Builds
 

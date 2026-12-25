@@ -1,25 +1,19 @@
 ---
 title: "Tujuan dan Aturan"
-description: "Bahasa ini belum diterjemahkan."
-template: splash
-prev: false
-next: false
-hero:
-  title: "Tujuan dan Aturan"
+description: "Penerbitan bukanlah pengesahan."
 ---
+# Tujuan arsip ini
 
-<div class="eshia-stub-card">
-  <p>Bahasa ini belum diterjemahkan.</p>
-  <a class="eshia-primary-btn" href="../fa/purpose/">Baca teks asli</a>
-</div>
+Sebuah **arsip rujukan** atas teks asli karya-karya yang lisensi penerbitannya bebas, agar para peneliti dapat **memverifikasi fakta langsung pada kitab-kitab itu sendiri**.
 
-<div class="eshia-notice-banner"><p>Teks ini diterbitkan semata-mata sebagai rujukan penelitian, tanpa penilaian atas isinya. Penerbitan bukanlah pengesahan, rekomendasi, atau ajakan untuk percaya maupun bertindak.</p></div>
+## Apa yang bukan dengan teks ini
 
-<nav class="eshia-lang-bar" aria-label="Bahasa yang tersedia">
-  <p class="eshia-lang-bar-title">Bahasa yang tersedia</p>
-  <div class="eshia-lang-pills">
-    <a class="eshia-lang-pill" dir="rtl" href="../fa/purpose/">فارسی</a>
-    <a class="eshia-lang-pill" dir="rtl" href="../ar/purpose/">العربية</a>
-    <a class="eshia-lang-pill" dir="ltr" href="../en/purpose/">English</a>
-  </div>
-</nav>
+- **Pengesahan** atas isi, klaim, atau argumennya.
+- **Rekomendasi atau ajakan** untuk bertindak atau percaya.
+- **Penilaian** terhadap mazhab, sekte, aliran, atau seseorang.
+- **Sensor**, penghapusan, atau penyuntingan makna teks.
+- **Afiliasi** dengan penulis, perawi, atau lembaga sumber.
+
+> **Penerbitan bukanlah pengesahan.** Teks direproduksi apa adanya.
+
+Penafsiran dan penggunaan menjadi tanggung jawab pembaca. Materi berasal dari dekade atau abad lampau dan harus dibaca dalam konteks sejarahnya.

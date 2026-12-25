@@ -21,7 +21,16 @@ hero:
   <div class="eshia-lang-pills">
     <a class="eshia-lang-pill" dir="rtl" href="../fa/">فارسی</a>
     <a class="eshia-lang-pill" dir="rtl" href="../ar/">العربية</a>
+    <a class="eshia-lang-pill" dir="rtl" href="../ur/">اردو</a>
     <span class="eshia-lang-pill is-active" dir="ltr" aria-current="page">English</span>
+    <a class="eshia-lang-pill" dir="ltr" href="../fr/">Français</a>
+    <a class="eshia-lang-pill" dir="ltr" href="../es/">Español</a>
+    <a class="eshia-lang-pill" dir="ltr" href="../pt/">Português</a>
+    <a class="eshia-lang-pill" dir="ltr" href="../ru/">Русский</a>
+    <a class="eshia-lang-pill" dir="ltr" href="../zh/">中文</a>
+    <a class="eshia-lang-pill" dir="ltr" href="../hi/">हिन्दी</a>
+    <a class="eshia-lang-pill" dir="ltr" href="../ja/">日本語</a>
+    <a class="eshia-lang-pill" dir="ltr" href="../id/">Bahasa Indonesia</a>
   </div>
 </nav>
 

@@ -1,25 +1,22 @@
 ---
 title: "Objet et règles"
-description: "Cette langue n'est pas encore traduite."
-template: splash
-prev: false
-next: false
-hero:
-  title: "Objet et règles"
+description: "La publication n'est pas une approbation."
 ---
+# Objet de cette archive
 
-<div class="eshia-stub-card">
-  <p>Cette langue n'est pas encore traduite.</p>
-  <a class="eshia-primary-btn" href="../fa/purpose/">Lire le texte original</a>
-</div>
+Une **archive de référence** du texte original d'œuvres dont la licence de
+publication est libre, afin que les chercheurs puissent **vérifier les faits
+dans les livres eux-mêmes**.
 
-<div class="eshia-notice-banner"><p>Ce texte est publié uniquement comme référence de recherche, sans jugement de son contenu. Publier ne vaut pas approbation, recommandation ou invitation à croire ou à agir.</p></div>
+## Ce que ce texte n'est pas
 
-<nav class="eshia-lang-bar" aria-label="Langues disponibles">
-  <p class="eshia-lang-bar-title">Langues disponibles</p>
-  <div class="eshia-lang-pills">
-    <a class="eshia-lang-pill" dir="rtl" href="../fa/purpose/">فارسی</a>
-    <a class="eshia-lang-pill" dir="rtl" href="../ar/purpose/">العربية</a>
-    <a class="eshia-lang-pill" dir="ltr" href="../en/purpose/">English</a>
-  </div>
-</nav>
+- Une **approbation** de son contenu, de ses thèses ou de ses arguments.
+- Une **recommandation ou une invitation** à agir ou à croire.
+- Un **jugement** sur une école, une confession, un courant ou une personne.
+- Une **censure**, suppression ou modification sémantique du texte.
+- Une **affiliation** avec les auteurs, les transmetteurs ou les institutions sources.
+
+> **La publication n'est pas une approbation.** Le texte est reproduit sans modification.
+
+L'interprétation et l'usage relèvent du lecteur. Ces textes datent de décennies
+ou de siècles et doivent être lus dans leur contexte historique.

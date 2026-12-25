@@ -19,7 +19,7 @@ outputs:
   web: published   # Astro Starlight static site from content/
   pdf: published   # ConTeXt LMTX printable PDF
   epub: published  # EPUB 3
-  translations: planned  # 12-language Eshia pipeline
+  translations: published  # 12-language Eshia pipeline
 provenance:
   origin: "Tarid"
   collection_note: "Published from the Tarid (نشر طرید) collection (distinct from Ghaemiyeh digital library editions)."

@@ -1,25 +1,19 @@
 ---
 title: "目的と規則"
-description: "この言語はまだ翻訳されていません。"
-template: splash
-prev: false
-next: false
-hero:
-  title: "目的と規則"
+description: "公開は承認を意味しません。"
 ---
+# 本書庫の目的
 
-<div class="eshia-stub-card">
-  <p>この言語はまだ翻訳されていません。</p>
-  <a class="eshia-primary-btn" href="../fa/purpose/">原文を読む</a>
-</div>
+本アーカイブは、自由な公開ライセンスを持つ著作の原文を収めた**参考アーカイブ**であり、研究者が**原典そのものに当たって事実を確認**できるようにするものです。
 
-<div class="eshia-notice-banner"><p>本テキストは研究上の参考資料としてのみ公開されており、その内容について何ら判断を加えるものではありません。公開は承認、推奨、信仰や行動への勧誘を意味しません。</p></div>
+## このテキストがそうでないもの
 
-<nav class="eshia-lang-bar" aria-label="利用可能な言語">
-  <p class="eshia-lang-bar-title">利用可能な言語</p>
-  <div class="eshia-lang-pills">
-    <a class="eshia-lang-pill" dir="rtl" href="../fa/purpose/">فارسی</a>
-    <a class="eshia-lang-pill" dir="rtl" href="../ar/purpose/">العربية</a>
-    <a class="eshia-lang-pill" dir="ltr" href="../en/purpose/">English</a>
-  </div>
-</nav>
+- 内容・主張・論証への**承認**。
+- 行動や信仰の**推奨または勧誘**。
+- 学派・宗派・潮流・個人に対する**判断**。
+- テキストの**検閲**、削除、意味的編集。
+- 著者・伝承者・出典機関との**関係**。
+
+> **公開は承認ではありません。** テキストは原文のまま収録されています。
+
+解釈と利用は読者の責任です。資料は数十年ないし数世紀前のものであり、歴史的文脈の中で読む必要があります。
